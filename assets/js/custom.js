@@ -120,39 +120,85 @@ $('.js-testimonials-slider').slick({
 });
 
 
+// accordion js....
 $(document).ready(function () {
-  $(".at-title").click(function () {
-    $(this)
-      .toggleClass("active")
-      .next(".at-tab")
-      .slideToggle()
-      .parent()
-      .siblings()
-      .find(".at-tab")
-      .slideUp()
-      .prev()
-      .removeClass("active");
-  });
+    $(".at-title").click(function () {
+        $(this)
+            .toggleClass("active")
+            .next(".at-tab")
+            .slideToggle()
+            .parent()
+            .siblings()
+            .find(".at-tab")
+            .slideUp()
+            .prev()
+            .removeClass("active");
+    });
 });
 
 
 // Images parallax
 gsap.utils.toArray('.gsap-parallax').forEach(container => {
-  const img = container.querySelector('img');
+    const img = container.querySelector('img');
 
-  const tl = gsap.timeline({
-    scrollTrigger: {
-      trigger: container,
-      scrub: true,
-      pin: false,
-    }
-  });
+    const tl = gsap.timeline({
+        scrollTrigger: {
+            trigger: container,
+            scrub: true,
+            pin: false,
+        }
+    });
 
-  tl.fromTo(img, {
-    yPercent: -25,
-    ease: 'none'
-  }, {
-    yPercent: 25,
-    ease: 'none'
-  });
+    tl.fromTo(img, {
+        yPercent: -25,
+        ease: 'none'
+    }, {
+        yPercent: 25,
+        ease: 'none'
+    });
+});
+
+
+
+//  Text Reveal animation on scroll //
+
+gsap.registerPlugin(ScrollTrigger);
+
+const splitTypes = document.querySelectorAll('.reveal-type');
+
+splitTypes.forEach((char) => {
+    const bg = char.dataset.bgColor;
+    const fg = char.dataset.fgColor;
+
+    const text = new SplitType(char, { types: 'chars' });
+
+    text.chars.forEach(c => c.style.display = "inline-block");
+
+    gsap.fromTo(
+        text.chars,
+        {
+            color: bg,
+            scale: 0.85,   // start slightly smaller for smoother growth
+            opacity: 0.2,  // softer fade start
+        },
+        {
+            color: fg,
+            scale: 1,      // natural scale
+            opacity: 1,
+            duration: 1.5, // slower, smoother motion
+            ease: "power2.out", // very fluid easing
+            stagger: {
+                each: 0.06, // slower reveal per letter
+                from: "start",
+            },
+            scrollTrigger: {
+                trigger: char,
+                start: "top 80%",
+                end: "top 20%",
+                scrub: true,
+                markers: false,
+                toggleActions: "play play reverse reverse",
+            }
+        }
+    );
 });

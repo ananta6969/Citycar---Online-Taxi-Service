@@ -12,6 +12,9 @@
     <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.11/dist/lenis.css">
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/fancybox.min.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet" href="assets/css/animate-min.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
@@ -212,7 +215,7 @@
             <div class="booking-form-wrap">
                 <div class="book-inner-box">
                     <span class="sub-heading">Online booking</span>
-                    <h2>Confirm your booking now!</h2>
+                    <h2 class="reveal-type" data-bg-color="#aaa" data-fg-color="inherit">Confirm your booking now!</h2>
                     <form>
                         <div class="row book-form-flex">
                             <div class="col-md-6 col-lg-4">
@@ -299,7 +302,7 @@
                     </div>
                 </div>
                 <div class="col-lg-6">
-                    <div class="company-right">
+                    <div class="company-right wow animate__bounceInRight">
                         <div class="sub-heading">Welcome to Our Company</div>
                         <h2>We Provide Trusted Cab Services</h2>
                         <p>We successfully cope with tasks of varying complexity, provide long-term guarantees and
@@ -319,7 +322,8 @@
                                 </div>
                                 <div class="com-right-video">
                                     <figure><img src="assets/img/our-company-right-videbg.png" alt=""></figure>
-                                    <a href="#" class="com-right-video__play"><i class="fa-solid fa-play"></i></a>
+                                    <a href="https://youtu.be/ZNRsgppXWZY" data-fancybox=""
+                                        class="com-right-video__play"><i class="fa-solid fa-play"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -335,13 +339,14 @@
         <div class="container">
             <div class="service-title text-center">
                 <div class="sub-heading">LATEST services</div>
-                <h2>Check out our all time best Services</h2>
+                <h2 class="reveal-type" data-bg-color="#aaa" data-fg-color="inherit">Check out our all time best
+                    Services</h2>
             </div>
             <div class="row service-flex">
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 wow animate__bounceInDown" data-wow-delay="0.1s">
                     <div class="service-col">
                         <div class="service-image">
-                            <figure class="gsap-parallax"><img src="assets/img/service-image-01.jpg" alt=""></figure>
+                            <figure><img src="assets/img/service-image-01.jpg" alt=""></figure>
                         </div>
                         <div class="service-detail">
                             <h5><a href="#">Business Transfer</a></h5>
@@ -350,10 +355,10 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 wow animate__bounceInDown" data-wow-delay="0.3s">
                     <div class="service-col">
                         <div class="service-image">
-                            <figure class="gsap-parallax"><img src="assets/img/service-image-02.jpg" alt=""></figure>
+                            <figure><img src="assets/img/service-image-02.jpg" alt=""></figure>
                         </div>
                         <div class="service-detail">
                             <h5><a href="#">Online Booking</a></h5>
@@ -362,10 +367,10 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-4">
+                <div class="col-md-6 col-lg-4 wow animate__bounceInDown" data-wow-delay="0.5s">
                     <div class="service-col">
                         <div class="service-image">
-                            <figure class="gsap-parallax"><img src="assets/img/service-image-03.jpg" alt=""></figure>
+                            <figure><img src="assets/img/service-image-03.jpg" alt=""></figure>
                         </div>
                         <div class="service-detail">
                             <h5><a href="#">City Transport</a></h5>
@@ -383,13 +388,53 @@
         <div class="container">
             <div class="our-plan-title text-center">
                 <div class="sub-heading">Select a plan that shouts</div>
-                <h2>Choose Your Taxi to Ride!</h2>
+                <h2 class="reveal-type" data-bg-color="#aaa" data-fg-color="inherit">Choose Your Taxi to Ride!</h2>
             </div>
             <div class="js-pricing-slider">
-                <div class="pricing-col">
+                <div class="pricing-col wow animate__bounceInUp" data-wow-delay="0.1s">
                     <div class="plan-cards">
                         <div class="service-image">
-                            <figure class="gsap-parallax"><img src="assets/img/pricing-image-01.jpg" alt=""></figure>
+                            <figure><img src="assets/img/pricing-image-01.jpg" alt=""></figure>
+                        </div>
+                        <div class="plan-detail">
+                            <h4>BMW X5 2008</h4>
+                            <span>Chicago</span>
+                            <ul>
+                                <li>Initial-Change <strong>$2.50</strong></li>
+                                <li>Per Mile/KM: <strong>$4.20</strong></li>
+                                <li>Per Stopped Trafic: <strong>$1.50</strong></li>
+                                <li>Passengers: <strong>4 Person</strong></li>
+                            </ul>
+                            <div class="plan-book-btn">
+                                <a href="#" class="btn">Book a Taxi</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-col wow animate__bounceInUp" data-wow-delay="0.3s">
+                    <div class="plan-cards">
+                        <div class="service-image">
+                            <figure><img src="assets/img/pricing-image-02.jpg" alt=""></figure>
+                        </div>
+                        <div class="plan-detail">
+                            <h4>BMW X5 2008</h4>
+                            <span>Chicago</span>
+                            <ul>
+                                <li>Initial-Change <strong>$2.50</strong></li>
+                                <li>Per Mile/KM: <strong>$4.20</strong></li>
+                                <li>Per Stopped Trafic: <strong>$1.50</strong></li>
+                                <li>Passengers: <strong>4 Person</strong></li>
+                            </ul>
+                            <div class="plan-book-btn">
+                                <a href="#" class="btn">Book a Taxi</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pricing-col wow animate__bounceInUp" data-wow-delay="0.5s">
+                    <div class="plan-cards">
+                        <div class="service-image">
+                            <figure><img src="assets/img/pricing-image-03.jpg" alt=""></figure>
                         </div>
                         <div class="plan-detail">
                             <h4>BMW X5 2008</h4>
@@ -409,47 +454,7 @@
                 <div class="pricing-col">
                     <div class="plan-cards">
                         <div class="service-image">
-                            <figure class="gsap-parallax"><img src="assets/img/pricing-image-02.jpg" alt=""></figure>
-                        </div>
-                        <div class="plan-detail">
-                            <h4>BMW X5 2008</h4>
-                            <span>Chicago</span>
-                            <ul>
-                                <li>Initial-Change <strong>$2.50</strong></li>
-                                <li>Per Mile/KM: <strong>$4.20</strong></li>
-                                <li>Per Stopped Trafic: <strong>$1.50</strong></li>
-                                <li>Passengers: <strong>4 Person</strong></li>
-                            </ul>
-                            <div class="plan-book-btn">
-                                <a href="#" class="btn">Book a Taxi</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="pricing-col">
-                    <div class="plan-cards">
-                        <div class="service-image">
-                            <figure class="gsap-parallax"><img src="assets/img/pricing-image-03.jpg" alt=""></figure>
-                        </div>
-                        <div class="plan-detail">
-                            <h4>BMW X5 2008</h4>
-                            <span>Chicago</span>
-                            <ul>
-                                <li>Initial-Change <strong>$2.50</strong></li>
-                                <li>Per Mile/KM: <strong>$4.20</strong></li>
-                                <li>Per Stopped Trafic: <strong>$1.50</strong></li>
-                                <li>Passengers: <strong>4 Person</strong></li>
-                            </ul>
-                            <div class="plan-book-btn">
-                                <a href="#" class="btn">Book a Taxi</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="pricing-col">
-                    <div class="plan-cards">
-                        <div class="service-image">
-                            <figure class="gsap-parallax"><img src="assets/img/pricing-image-01.jpg" alt=""></figure>
+                            <figure><img src="assets/img/pricing-image-01.jpg" alt=""></figure>
                         </div>
                         <div class="plan-detail">
                             <h4>BMW X5 2008</h4>
@@ -480,7 +485,8 @@
             <div class="testi-right">
                 <div class="row justify-content-lg-end">
                     <div class="col-lg-8 col-xl-7">
-                        <h2>Citycar Passengers Reviews...</h2>
+                        <h2 class="reveal-type" data-bg-color="#aaa" data-fg-color="inherit">Citycar Passengers
+                            Reviews...</h2>
                         <div class="js-testimonials-slider">
                             <div class="testimonials-col">
                                 <div class="testi-inner">
@@ -587,7 +593,8 @@
                     <div class="faq-left-panel">
                         <div class="faq-title">
                             <div class="sub-heading">Have you any question?</div>
-                            <h2>Frequently Asked Questions?</h2>
+                            <h2 class="reveal-type" data-bg-color="#aaa" data-fg-color="inherit">Frequently Asked
+                                Questions?</h2>
                         </div>
 
                         <div class="faq-accordion">
@@ -643,11 +650,12 @@
     <section class="video-section">
         <div class="container">
             <div class="video-content-text">
-                <a href="#" class="video__play">
+                <a href="https://youtu.be/LmZFuwitVkQ" data-fancybox="" class="video__play">
                     <i class="fa-solid fa-play"></i>
                     <img src="assets/img/video-play-btn-text.png" alt="">
                 </a>
-                <h2>See Our Easy Booking Form To Get Vehicle</h2>
+                <h2 class="reveal-type" data-bg-color="#aaa" data-fg-color="inherit">See Our Easy Booking Form To Get
+                    Vehicle</h2>
             </div>
         </div>
     </section>
@@ -658,7 +666,8 @@
             <div class="cta-wrapper">
                 <div class="cta-content">
                     <div class="sub-heading">contact us</div>
-                    <h2>We Provide Trusted Cab Service</h2>
+                    <h2 class="reveal-type" data-bg-color="#aaa" data-fg-color="inherit">We Provide Trusted Cab Service
+                    </h2>
                     <a href="#" class="btn">Book a Taxi</a>
                 </div>
                 <div class="cta-man-image">
@@ -673,7 +682,7 @@
         <div class="container">
             <div class="news-heading text-center">
                 <div class="sub-heading">News & Updates</div>
-                <h2>Recent Articles</h2>
+                <h2 class="reveal-type" data-bg-color="#aaa" data-fg-color="inherit">Recent Articles</h2>
             </div>
             <div class="row news-flex">
                 <div class="col-md-6 col-lg-4">
@@ -815,24 +824,50 @@
 
     <script src="assets/js/jquery.js"></script>
     <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+    <script src='https://unpkg.com/split-type'></script>
     <script src="assets/js/bootstrap.min.js"></script>
     <script src="assets/js/slick.min.js"></script>
     <script src="assets/js/gsap.min.js"></script>
     <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/fancybox.min.js"></script>
+    <script src="assets/js/wow.js"></script>
+    <script src="assets/js/wow.min.js"></script>
     <script src="assets/js/custom.js"></script>
 
 
     <script>
+        // Lenis init
         const lenis = new Lenis();
+        let currentTimeValue = 600;
 
         lenis.on('scroll', ScrollTrigger.update);
 
+        function updateTimeValue() {
+            currentTimeValue = window.innerWidth < 1024 ? 1300 : 600;
+        }
+
+        updateTimeValue();
+
         gsap.ticker.add((time) => {
-            lenis.raf(time * 800);
+            lenis.raf(time * currentTimeValue);
         });
 
-        gsap.ticker.lagSmoothing(0);
+        gsap.ticker.lagSmoothing(20);
+        window.addEventListener('resize', updateTimeValue);
 
+
+        // Wow Init
+        wow = new WOW(
+            {
+                boxClass: 'wow',
+                animateClass: 'animated',
+                offset: 200,
+                mobile: false,
+                duration: '1s',
+                live: true
+            }
+        )
+        wow.init();
     </script>
 
 </body>
